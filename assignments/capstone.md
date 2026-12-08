@@ -21,7 +21,9 @@ Use the queries in the file
 Ref: 32-agentic-capstone-assignments\Agentic_Cyber_Security_Assistant_v2.1_Test_Queries.md
 
 Test each of the 10 queries in the notebook 
+
 Record the results in a text file
+
 Feel free to use AI tools to build automation task for testing
 
 ***ADDITIONAL:***
