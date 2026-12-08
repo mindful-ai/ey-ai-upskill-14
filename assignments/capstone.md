@@ -4,15 +4,20 @@
 ***PART 1:***
 
 Ref: 32-agentic-capstone-assignments\Agentic_Cyber_Security_Assistant_v2.1.ipynb
+
 Exercise the notebook from section 7 through section 14
+
 Run every cell
+
 Debug with AI tools if necessary
 
 
 ***PART 2:***
 
 Ref: 32-agentic-capstone-assignments\Agentic_Cyber_Security_Assistant_v2.1.ipynb
+
 Use the queries in the file
+
 Ref: 32-agentic-capstone-assignments\Agentic_Cyber_Security_Assistant_v2.1_Test_Queries.md
 
 Test each of the 10 queries in the notebook 
@@ -24,6 +29,7 @@ Feel free to use AI tools to build automation task for testing
 Productize your ideas
 
 Build a complete web-application using Flask
+
 Have a chatbot integrated into the application
     - Chatbot should show the tools used
 Use AI tools
